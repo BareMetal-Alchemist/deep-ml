@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 0 math · 1 intuition
+**2** solved · 1 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://BareMetal-Alchemist.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-26 | [solution](problems/0001-matrix-vector-dot-product) |
 
 ## Intuition
 
